@@ -1,0 +1,14 @@
+{
+  "sessions": {
+    "019efdfe-31d7-7ee3-9051-a77dcde64d5b": {
+      "ordinary_no_progress_guard": {
+        "fingerprint": "ordinary|수정 완료. `src/app.js`는 canvas 조립만 남기고, 게임 로직을 `src/game/`, ui를 `src/components/hud.js`로 나눴습니다. 주요 변경: - [world.js](z:/work/0.project/0.ai/0.game/minecraft-clone/src/game/world.js): 블록 월드, 설치/파괴, 조명, 포인터 락 - [player.js](z:/work/0.project/0.ai/0.game/minecraft-clone/src/game/player.js): wasd 이동, 점프 - [block.js](z:/work/0.project/0.ai/0.game/minecraft-clone/src/game/block.js): 큐브 렌더링 - [worlddata.js](z:/work/0.project/0.ai/0.game/minecraft-clone/src/game/worlddata.js): 지형/나무/돌 생성 - [hud.js](z:/work/0.project/0.ai/0.game/minecraft-clone/src/components/hud.js): 크로스헤어, 핫바, 조작 안내 검증: `bun run build` 통과. `@mediapipe/tasks-vision` sourcemap 경고만 남습니다. 개발 서버는 `http://localhost:3000`에서 응답 확인했습니다. skipped: vite 전환, 텍스처 이미지, 충돌 물리 고도화. 지금은 “마인크래프트 느낌 나는 플레이 가능한 최소 구조”까지만 넣었습니다.",
+        "first_seen_at": "2026-06-25T09:10:43.916Z",
+        "last_seen_at": "2026-06-25T09:10:43.916Z",
+        "repeat_count": 1,
+        "last_turn_id": "019efe04-27d0-78c0-9c7e-211ce9514ae9",
+        "last_thread_id": null
+      }
+    }
+  }
+}
