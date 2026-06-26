@@ -6,9 +6,9 @@ export default function Hud({ locked, selectedBlock, onSelectBlock }) {
       <div className="crosshair" />
 
       <section className="panel">
-        <h1>Minecraft Clone</h1>
+        <h1>Voxel Sandbox</h1>
         <p>{locked ? 'WASD / Space / Mouse' : 'Click the world to play'}</p>
-        <p>Left click breaks. Right click places.</p>
+        <p>Left breaks. Right places. 1-6 or wheel selects.</p>
       </section>
 
       <nav className="hotbar" aria-label="Block type">
@@ -21,6 +21,7 @@ export default function Hud({ locked, selectedBlock, onSelectBlock }) {
             title={block.label}
           >
             <span style={{ background: block.preview }} />
+            <em>{block.label}</em>
           </button>
         ))}
       </nav>
